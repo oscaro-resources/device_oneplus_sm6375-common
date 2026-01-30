@@ -30,3 +30,8 @@ persist.timed.enable=true
 # WiFi Display
 persist.debug.wfd.enable=1
 persist.sys.wfd.virtual=0
+
+# Device specs
+ro.product.marketname=OnePlus Nord CE2 Lite 5G
+ro.infinity.soc=Snapdragon 695
+ro.infinity.camera=64MP + 2MP + 2MP
